@@ -1,0 +1,19 @@
+path: D:\Project\ProjectTrafficLightDetection
+train: D:\Project\ProjectTrafficLightDetection\dataset_split\train
+val: D:\Project\ProjectTrafficLightDetection\dataset_split\val
+test: D:\Project\ProjectTrafficLightDetection\dataset_split\test
+nc: 11
+names:
+  [
+    "dont_go_straight_arrow",
+    "dont_turn_left",
+    "dont_turn_right",
+    "go_straight_arrow",
+    "green_light_circle",
+    "off_light",
+    "red_light_circle",
+    "sign_number",
+    "turn_left",
+    "turn_right",
+    "yellow_light",
+  ]
